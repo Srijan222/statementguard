@@ -5,7 +5,9 @@ import {
   ChevronLeft,
   ChevronRight,
   Crosshair,
+  ExternalLink,
   Eye,
+  FileText,
   Flame,
   Keyboard,
   Loader2,
@@ -15,6 +17,7 @@ import {
   ScanLine,
   ShieldAlert,
   Upload,
+  Zap,
 } from "lucide-react";
 import type { Anomaly, BBox, ClonePairSchema, PageAsset, PresetId, TransactionRow } from "@/lib/api";
 import { resolveArtifactUrl } from "@/lib/api";
@@ -74,6 +77,17 @@ function drawCornerBrackets(
   ctx.stroke();
 }
 
+const STATIC_SAMPLES = [
+  { file: "preset_a_clean.pdf", label: "Preset A (Clean PDF)", dot: "bg-emerald-400" },
+  { file: "preset_b_vector_edit.pdf", label: "Preset B (Vector Edit)", dot: "bg-rose-400" },
+  { file: "preset_c_photo_splice.jpg", label: "Preset C (Photo Splice)", dot: "bg-amber-400" },
+  { file: "preset_d_missing_page.pdf", label: "Preset D (Missing P2)", dot: "bg-sky-400" },
+  { file: "preset_d_missing_page2.pdf", label: "Preset D (Page 2)", dot: "bg-sky-300" },
+  { file: "eval_l4_domain_risk.pdf", label: "L4 Risk PDF", dot: "bg-orange-400" },
+  { file: "eval_copy_move_clone.jpg", label: "Copy-Move JPG", dot: "bg-violet-400" },
+];
+const SAMPLE_FILE_SET = new Set(STATIC_SAMPLES.map((s) => s.file));
+
 export default function DocumentViewer({
   pages,
   transactions,
@@ -105,7 +119,20 @@ export default function DocumentViewer({
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [imgSize, setImgSize] = useState<{ w: number; h: number }>({ w: 0, h: 0 });
   const [fitBaseW, setFitBaseW] = useState<number>(720);
+  const [loadElapsedS, setLoadElapsedS] = useState(0);
   const pulseStartRef = useRef<number>(0);
+
+  useEffect(() => {
+    if (!isLoading) {
+      setLoadElapsedS(0);
+      return;
+    }
+    const t0 = performance.now();
+    const id = window.setInterval(() => {
+      setLoadElapsedS((performance.now() - t0) / 1000);
+    }, 200);
+    return () => window.clearInterval(id);
+  }, [isLoading]);
 
   const activePage = useMemo(
     () => pages.find((p) => p.page === currentPage) || pages[0] || null,
@@ -628,18 +655,29 @@ export default function DocumentViewer({
       >
         {/* Live Scan-Beam Loading Overlay */}
         {isLoading && (
-          <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[#07090d]/78 backdrop-blur-[2px]" style={{ zIndex: "var(--z-popover)" }}>
+          <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[#07090d]/82 px-6 backdrop-blur-[2px]" style={{ zIndex: "var(--z-popover)" }}>
             <div className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-sky-400/70 scan-beam" />
-            <div className="flex h-10 w-10 items-center justify-center rounded-full border border-sky-400/35 bg-sky-400/10 text-sky-300">
-              <Loader2 className="h-4.5 w-4.5 animate-spin" />
+            <div className="flex h-11 w-11 items-center justify-center rounded-full border border-sky-400/40 bg-sky-400/12 text-sky-300">
+              {loadElapsedS >= 2.5 ? (
+                <Zap className="h-5 w-5 animate-pulse text-emerald-300" />
+              ) : (
+                <Loader2 className="h-5 w-5 animate-spin" />
+              )}
             </div>
-            <div className="text-center">
-              <p className="text-[12.5px] font-semibold text-slate-100">
-                Auditing document across 4 layers
+            <div className="max-w-sm text-center">
+              <p className="text-[13px] font-semibold text-slate-100">
+                {loadElapsedS >= 2.5
+                  ? "Activating on-demand GPU…"
+                  : "Auditing document across 4 layers"}
               </p>
               <p className="mt-1 font-mono-num text-[11px] text-sky-300">
-                {sseMessage || "Initializing pipeline"}
+                {sseMessage || "Initializing pipeline"} · {loadElapsedS.toFixed(1)}s
               </p>
+              {loadElapsedS >= 2.5 && (
+                <p className="mt-1.5 text-[10.5px] leading-relaxed text-[var(--text-secondary)]">
+                  First request wakes the serverless Tesla T4 (~10–15s). It sleeps back to $0/hr after 60s idle to save cost.
+                </p>
+              )}
             </div>
           </div>
         )}
@@ -654,6 +692,17 @@ export default function DocumentViewer({
               <span className="min-w-0 flex-1 truncate text-[var(--text-secondary)]">
                 {documentName}
               </span>
+              {SAMPLE_FILE_SET.has(documentName.split(" ")[0]) && (
+                <a
+                  href={`/samples/${documentName.split(" ")[0]}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Open raw synthetic sample file (zero GPU cost)"
+                  className="inline-flex shrink-0 items-center gap-1 rounded border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-1.5 py-0.5 text-[10px] text-sky-300 hover:border-sky-400/50 hover:text-sky-200"
+                >
+                  Open original <ExternalLink className="h-2.5 w-2.5" />
+                </a>
+              )}
               <span className="shrink-0 whitespace-nowrap">
                 {activePage.width}×{activePage.height} · 150 DPI
                 {activePage.neural_max_prob ? ` · CNN ${(activePage.neural_max_prob * 100).toFixed(0)}%` : ""}
@@ -807,6 +856,35 @@ export default function DocumentViewer({
                   </span>
                 </button>
               ))}
+            </div>
+
+            {/* Zero-GPU Static Sample File Browser */}
+            <div className="mt-4 w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)]/55 px-3.5 py-2.5 text-left">
+              <div className="mb-2 flex items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-200">
+                  <FileText className="h-3 w-3 text-sky-300" />
+                  Inspect Raw Sample Documents
+                </span>
+                <span className="font-mono-num text-[9.5px] text-emerald-400/90">
+                  $0 CDN · zero GPU wake
+                </span>
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {STATIC_SAMPLES.map((s) => (
+                  <a
+                    key={s.file}
+                    href={`/samples/${s.file}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={`Open /samples/${s.file} in new tab`}
+                    className="inline-flex items-center gap-1.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2 py-1 font-mono-num text-[10px] text-[var(--text-secondary)] transition-colors hover:border-sky-400/45 hover:text-slate-100"
+                  >
+                    <span className={`h-1.5 w-1.5 rounded-full ${s.dot}`} />
+                    {s.label}
+                    <ExternalLink className="h-2.5 w-2.5 opacity-60" />
+                  </a>
+                ))}
+              </div>
             </div>
           </div>
         )}

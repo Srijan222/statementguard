@@ -1,0 +1,80 @@
+{
+  "model": "StatementGuard-ForensicDualNet v4.1 (Pretrained ResNet18 + SRM/ELA + SE-Gate, Anti-Shortcut)",
+  "license_note": "Code Apache-2.0; RealText-V2 subset CC-BY-NC-4.0 (eval/research only)",
+  "params": 11763969,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "real_train_docs": 501,
+  "real_val_docs": 87,
+  "real_heldout_test_docs": 46,
+  "train_patches": 8618,
+  "best_epoch": 12,
+  "val_roc_auc": 0.8702,
+  "val_pr_auc": 0.8509,
+  "val_selected_threshold": 0.89,
+  "val_f1": 0.7857,
+  "train_seconds": 686.0,
+  "heldout_realtext_roc_auc": 0.8998,
+  "heldout_realtext_pr_auc": 0.9157,
+  "at_val_threshold": {
+    "threshold": 0.89,
+    "f1": 0.7419,
+    "precision": 0.5897,
+    "recall": 1.0,
+    "fpr": 0.6957
+  },
+  "at_0_50": {
+    "f1": 0.6667,
+    "precision": 0.5,
+    "recall": 1.0
+  },
+  "history": [
+    {
+      "epoch": 2,
+      "loss": 0.6047,
+      "val_auc": 0.7569,
+      "val_pr_auc": 0.8061
+    },
+    {
+      "epoch": 4,
+      "loss": 0.4817,
+      "val_auc": 0.7611,
+      "val_pr_auc": 0.7875
+    },
+    {
+      "epoch": 6,
+      "loss": 0.3901,
+      "val_auc": 0.6697,
+      "val_pr_auc": 0.7311
+    },
+    {
+      "epoch": 8,
+      "loss": 0.3232,
+      "val_auc": 0.8161,
+      "val_pr_auc": 0.7841
+    },
+    {
+      "epoch": 10,
+      "loss": 0.2787,
+      "val_auc": 0.8208,
+      "val_pr_auc": 0.8133
+    },
+    {
+      "epoch": 12,
+      "loss": 0.2519,
+      "val_auc": 0.8584,
+      "val_pr_auc": 0.8539
+    },
+    {
+      "epoch": 14,
+      "loss": 0.2384,
+      "val_auc": 0.7912,
+      "val_pr_auc": 0.8311
+    },
+    {
+      "epoch": 16,
+      "loss": 0.2396,
+      "val_auc": 0.8401,
+      "val_pr_auc": 0.8351
+    }
+  ]
+}

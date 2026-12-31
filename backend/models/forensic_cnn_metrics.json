@@ -1,0 +1,22 @@
+{
+  "model": "StatementGuard-ForensicCNN v2 (Dual-Stream RGB+SRM+ELA, Hard-Negative Aligned)",
+  "license": "Apache-2.0",
+  "device_trained": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "params": 357697,
+  "epochs": 26,
+  "train_samples": 2100,
+  "val_samples": 375,
+  "test_samples": 540,
+  "train_seconds": 212.6,
+  "test_roc_auc": 0.9943,
+  "test_accuracy": 0.9648,
+  "test_precision": 0.9623,
+  "test_recall": 0.9583,
+  "test_f1": 0.9603,
+  "confusion": {
+    "tp": 230,
+    "tn": 291,
+    "fp": 9,
+    "fn": 10
+  }
+}

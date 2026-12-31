@@ -1,0 +1,728 @@
+[
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00000588",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00000588.jpg",
+    "mask": "masks\\GenText_Forensic_00000588_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001463",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001463.jpg",
+    "mask": "masks\\GenText_Forensic_00001463_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001801",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001801.jpg",
+    "mask": "masks\\GenText_Forensic_00001801_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001544",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001544.jpg",
+    "mask": "masks\\GenText_Forensic_00001544_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00000373",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00000373.jpg",
+    "mask": "masks\\GenText_Forensic_00000373_mask.png"
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00001608",
+    "language_code": "en",
+    "is_forged": true,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00001608.jpg",
+    "mask": "masks\\GenText_Forensic_00001608_mask.png",
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]:** FORGED\n    **[RISK_SCORE]:** 100 \n    *(Calculated Risk: Visual Clumsy (2\u00d715) + Logical Fraud (5\u00d712) + "
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00001078",
+    "language_code": "en",
+    "is_forged": true,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00001078.jpg",
+    "mask": "masks\\GenText_Forensic_00001078_mask.png",
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]:** FORGED\n    **[RISK_SCORE]:** 82\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nThe following sections detail the s"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00005861",
+    "language_code": "zh",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00005861.jpg",
+    "mask": "masks\\GenText_Forensic_00005861_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00015505",
+    "language_code": "id",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00015505.jpg",
+    "mask": "masks\\GenText_Forensic_00015505_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001256",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001256.jpg",
+    "mask": "masks\\GenText_Forensic_00001256_mask.png"
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00015538",
+    "language_code": "id",
+    "is_forged": true,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00015538.jpg",
+    "mask": "masks\\GenText_Forensic_00015538_mask.png",
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]:** FORGED\n    **[RISK_SCORE]:** 27\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nThe following sections detail the s"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001304",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001304.jpg",
+    "mask": "masks\\GenText_Forensic_00001304_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001380",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001380.jpg",
+    "mask": "masks\\GenText_Forensic_00001380_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00012599",
+    "language_code": "ms",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00012599.jpg",
+    "mask": "masks\\GenText_Forensic_00012599_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00012890",
+    "language_code": "ms",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00012890.jpg",
+    "mask": "masks\\GenText_Forensic_00012890_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00000870",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00000870.jpg",
+    "mask": "masks\\GenText_Forensic_00000870_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00014929",
+    "language_code": "id",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00014929.jpg",
+    "mask": "masks\\GenText_Forensic_00014929_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00005116",
+    "language_code": "zh",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00005116.jpg",
+    "mask": "masks\\GenText_Forensic_00005116_mask.png"
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00001860",
+    "language_code": "en",
+    "is_forged": true,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00001860.jpg",
+    "mask": "masks\\GenText_Forensic_00001860_mask.png",
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]:** FORGED\n    **[RISK_SCORE]:** 74\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nThe following sections detail the s"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001486",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001486.jpg",
+    "mask": "masks\\GenText_Forensic_00001486_mask.png"
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00000275",
+    "language_code": "en",
+    "is_forged": true,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00000275.jpg",
+    "mask": "masks\\GenText_Forensic_00000275_mask.png",
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]:** FORGED\n    **[RISK_SCORE]:** 70\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nThe following sections detail the s"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00012684",
+    "language_code": "ms",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00012684.jpg",
+    "mask": "masks\\GenText_Forensic_00012684_mask.png"
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00000128",
+    "language_code": "en",
+    "is_forged": true,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00000128.jpg",
+    "mask": "masks\\GenText_Forensic_00000128_mask.png",
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]:** FORGED\n    **[RISK_SCORE]:** 65\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nThe following sections detail the s"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001934",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001934.jpg",
+    "mask": "masks\\GenText_Forensic_00001934_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001592",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001592.jpg",
+    "mask": "masks\\GenText_Forensic_00001592_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00012055",
+    "language_code": "ms",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00012055.jpg",
+    "mask": "masks\\GenText_Forensic_00012055_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00015629",
+    "language_code": "id",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00015629.jpg",
+    "mask": "masks\\GenText_Forensic_00015629_mask.png"
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00001333",
+    "language_code": "en",
+    "is_forged": true,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00001333.jpg",
+    "mask": "masks\\GenText_Forensic_00001333_mask.png",
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]:** FORGED\n    **[RISK_SCORE]:** 71\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nThe following sections detail the s"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001798",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001798.jpg",
+    "mask": "masks\\GenText_Forensic_00001798_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001671",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001671.jpg",
+    "mask": "masks\\GenText_Forensic_00001671_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00000569",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00000569.jpg",
+    "mask": "masks\\GenText_Forensic_00000569_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00009591",
+    "language_code": "th",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00009591.jpg",
+    "mask": "masks\\GenText_Forensic_00009591_mask.png"
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00000029",
+    "language_code": "en",
+    "is_forged": true,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00000029.jpg",
+    "mask": "masks\\GenText_Forensic_00000029_mask.png",
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]:** FORGED\n    **[RISK_SCORE]:** 43\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nThe following sections detail the s"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001575",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001575.jpg",
+    "mask": "masks\\GenText_Forensic_00001575_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00000356",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00000356.jpg",
+    "mask": "masks\\GenText_Forensic_00000356_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001363",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001363.jpg",
+    "mask": "masks\\GenText_Forensic_00001363_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001362",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001362.jpg",
+    "mask": "masks\\GenText_Forensic_00001362_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00000524",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00000524.jpg",
+    "mask": "masks\\GenText_Forensic_00000524_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00015663",
+    "language_code": "id",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00015663.jpg",
+    "mask": "masks\\GenText_Forensic_00015663_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00004132",
+    "language_code": "zh",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00004132.jpg",
+    "mask": "masks\\GenText_Forensic_00004132_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00001992",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00001992.jpg",
+    "mask": "masks\\GenText_Forensic_00001992_mask.png"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00000357",
+    "language_code": "en",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00000357.jpg",
+    "mask": "masks\\GenText_Forensic_00000357_mask.png"
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00012638",
+    "language_code": "ms",
+    "is_forged": true,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00012638.jpg",
+    "mask": "masks\\GenText_Forensic_00012638_mask.png",
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]:** FORGED\n    **[RISK_SCORE]:** 100\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nThe following sections detail the "
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00009322",
+    "language_code": "th",
+    "is_forged": true,
+    "image": "images\\GenText_Forensic_00009322.jpg",
+    "mask": "masks\\GenText_Forensic_00009322_mask.png"
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00016623",
+    "language_code": "id",
+    "is_forged": false,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00016623.png",
+    "mask": null,
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]: AUTHENTIC**\n    **[RISK_SCORE]: 0**\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nNo anomalies detected. The docume"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002653",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002653.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002789",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002789.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00016184",
+    "language_code": "id",
+    "is_forged": false,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00016184.png",
+    "mask": null,
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]: AUTHENTIC**\n    **[RISK_SCORE]: 0**\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nNo anomalies detected. The docume"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002301",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002301.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00016196",
+    "language_code": "id",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00016196.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00013245",
+    "language_code": "ms",
+    "is_forged": false,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00013245.png",
+    "mask": null,
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]: AUTHENTIC**\n    **[RISK_SCORE]: 0**\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nNo anomalies detected. The docume"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00019216",
+    "language_code": "ar",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00019216.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00010415",
+    "language_code": "th",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00010415.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002914",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002914.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00013206",
+    "language_code": "ms",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00013206.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00016299",
+    "language_code": "id",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00016299.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00018694",
+    "language_code": "ar",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00018694.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002965",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002965.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00010479",
+    "language_code": "th",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00010479.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00013543",
+    "language_code": "ms",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00013543.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002903",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002903.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00016319",
+    "language_code": "id",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00016319.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002206",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002206.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002108",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002108.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002024",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002024.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002165",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002165.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002669",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002669.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00006088",
+    "language_code": "zh",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00006088.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00016596",
+    "language_code": "id",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00016596.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002339",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002339.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00013476",
+    "language_code": "ms",
+    "is_forged": false,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00013476.png",
+    "mask": null,
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]: AUTHENTIC**\n    **[RISK_SCORE]: 0**\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nNo anomalies detected. The docume"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00006096",
+    "language_code": "zh",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00006096.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002331",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002331.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00019278",
+    "language_code": "ar",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00019278.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00006392",
+    "language_code": "zh",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00006392.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002829",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002829.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00016505",
+    "language_code": "id",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00016505.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00016148",
+    "language_code": "id",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00016148.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00010558",
+    "language_code": "th",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00010558.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002999",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002999.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00013833",
+    "language_code": "ms",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00013833.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002409",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002409.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00013055",
+    "language_code": "ms",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00013055.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00002235",
+    "language_code": "en",
+    "is_forged": false,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00002235.png",
+    "mask": null,
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]: AUTHENTIC**\n    **[RISK_SCORE]: 0**\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nNo anomalies detected. The docume"
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00006694",
+    "language_code": "zh",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00006694.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_train500",
+    "sample_id": "GenText_Forensic_00002352",
+    "language_code": "en",
+    "is_forged": false,
+    "image": "images\\GenText_Forensic_00002352.png",
+    "mask": null
+  },
+  {
+    "root": "realtext_v2_balanced",
+    "sample_id": "GenText_Forensic_00016165",
+    "language_code": "id",
+    "is_forged": false,
+    "split": "train",
+    "image": "images\\GenText_Forensic_00016165.png",
+    "mask": null,
+    "report_excerpt": "# FORGERY ANALYSIS  REPORT\n\n**Report ID:** FAR-xxxx-xx-xx\n**Date of Examination:** xxxx-xx-xx\n**Case Type:** Document Authentication & Fraud Analysis\n\n**Overall Assessment:**\n    **[Conclusion]: AUTHENTIC**\n    **[RISK_SCORE]: 0**\n\n---\n\n## DETAILED ANOMALY ANALYSIS\n\nNo anomalies detected. The docume"
+  }
+]

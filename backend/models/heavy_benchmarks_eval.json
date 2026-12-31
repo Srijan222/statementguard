@@ -1,0 +1,96 @@
+{
+  "r3": {
+    "rt_v1": {
+      "n": 240,
+      "pos": 120,
+      "roc_auc": 0.5544,
+      "pr_auc": 0.5931,
+      "best_f1": 0.6723,
+      "best_prec": 0.5063,
+      "best_rec": 1.0,
+      "best_fpr": 0.975
+    },
+    "elapsed_s": 64.5
+  },
+  "adcd": {
+    "rt_v1": {
+      "n": 240,
+      "pos": 120,
+      "roc_auc": 0.644,
+      "pr_auc": 0.6567,
+      "best_f1": 0.6734,
+      "best_prec": 0.565,
+      "best_rec": 0.8333,
+      "best_fpr": 0.6417
+    },
+    "tdoc_2_8m_pixel": {
+      "n_docs": 60,
+      "mean_pixel_roc_auc": 0.7408,
+      "median_pixel_roc_auc": 0.757,
+      "top1pct_localization_hit_rate": 0.3667,
+      "mean_forged_over_bg_ratio": 1.695
+    },
+    "elapsed_s": 587.5
+  },
+  "r15": {
+    "rt_v1": {
+      "n": 240,
+      "pos": 120,
+      "roc_auc": 0.6383,
+      "pr_auc": 0.6569,
+      "best_f1": 0.6723,
+      "best_prec": 0.5063,
+      "best_rec": 1.0,
+      "best_fpr": 0.975
+    },
+    "tdoc_2_8m_pixel": {
+      "n_docs": 60,
+      "mean_pixel_roc_auc": 0.746,
+      "median_pixel_roc_auc": 0.7441,
+      "top1pct_localization_hit_rate": 0.3667,
+      "mean_forged_over_bg_ratio": 1.597
+    },
+    "elapsed_s": 606.4
+  },
+  "r14b": {
+    "rt_v1": {
+      "n": 240,
+      "pos": 120,
+      "roc_auc": 0.5309,
+      "pr_auc": 0.5361,
+      "best_f1": 0.6667,
+      "best_prec": 0.5,
+      "best_rec": 1.0,
+      "best_fpr": 1.0
+    },
+    "tdoc_2_8m_pixel": {
+      "n_docs": 60,
+      "mean_pixel_roc_auc": 0.7829,
+      "median_pixel_roc_auc": 0.8551,
+      "top1pct_localization_hit_rate": 0.1333,
+      "mean_forged_over_bg_ratio": 2.198
+    },
+    "elapsed_s": 155.4
+  },
+  "r14c": {
+    "rt_v1": {
+      "n": 240,
+      "pos": 120,
+      "roc_auc": 0.6349,
+      "pr_auc": 0.6505,
+      "best_f1": 0.6667,
+      "best_prec": 0.5,
+      "best_rec": 1.0,
+      "best_fpr": 1.0
+    },
+    "tdoc_2_8m_pixel": {
+      "n_docs": 60,
+      "mean_pixel_roc_auc": 0.9019,
+      "median_pixel_roc_auc": 0.9338,
+      "top1pct_localization_hit_rate": 0.7167,
+      "mean_forged_over_bg_ratio": 3.965
+    },
+    "elapsed_s": 2941.9,
+    "chosen": "best_ep"
+  }
+}

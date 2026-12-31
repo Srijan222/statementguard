@@ -1,0 +1,192 @@
+{
+  "model": "Jason37437/SEED (MIT, DINOv3 ViT-L/16 + LoRA + EoMT)",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU bf16",
+  "peak_vram_mb": 601.6,
+  "load_stats": {
+    "missing": 0,
+    "unexpected": 0,
+    "missing_sample": [],
+    "unexpected_sample": []
+  },
+  "elapsed_s": 88.4,
+  "zero_shot_presets": [
+    {
+      "case": "A_clean_p1",
+      "expected_forged": false,
+      "seed_image_prob": 0.8998,
+      "mask_max": 0.9989,
+      "mask_area_gt50": 0.00594,
+      "latency_ms": 1215
+    },
+    {
+      "case": "B_vector_edit_p2",
+      "expected_forged": true,
+      "seed_image_prob": 0.8891,
+      "mask_max": 0.9983,
+      "mask_area_gt50": 0.00261,
+      "latency_ms": 110
+    },
+    {
+      "case": "C_photo_splice",
+      "expected_forged": true,
+      "seed_image_prob": 0.2785,
+      "mask_max": 0.9958,
+      "mask_area_gt50": 0.00459,
+      "latency_ms": 118
+    },
+    {
+      "case": "D_missing_p1",
+      "expected_forged": false,
+      "seed_image_prob": 0.8998,
+      "mask_max": 0.9989,
+      "mask_area_gt50": 0.00594,
+      "latency_ms": 96
+    },
+    {
+      "case": "L4_domain_p1",
+      "expected_forged": false,
+      "seed_image_prob": 0.8328,
+      "mask_max": 0.9984,
+      "mask_area_gt50": 0.00764,
+      "latency_ms": 103
+    },
+    {
+      "case": "CM_clone",
+      "expected_forged": true,
+      "seed_image_prob": 0.7534,
+      "mask_max": 0.9989,
+      "mask_area_gt50": 0.00684,
+      "latency_ms": 111
+    }
+  ],
+  "zero_shot_clean_external_bank_fpr": 1.0,
+  "zero_shot_clean_external_bank": [
+    {
+      "file": "bsb-001-statement.pdf",
+      "seed_prob": 0.9047,
+      "mask_max": 0.991,
+      "fp_at_0_50": true
+    },
+    {
+      "file": "bsb-002-statement.pdf",
+      "seed_prob": 0.8199,
+      "mask_max": 0.9488,
+      "fp_at_0_50": true
+    },
+    {
+      "file": "bsb-003-statement.pdf",
+      "seed_prob": 0.7074,
+      "mask_max": 0.9983,
+      "fp_at_0_50": true
+    },
+    {
+      "file": "bsb-004-statement.pdf",
+      "seed_prob": 0.6584,
+      "mask_max": 1.0,
+      "fp_at_0_50": true
+    },
+    {
+      "file": "bsb-005-statement.pdf",
+      "seed_prob": 0.8529,
+      "mask_max": 0.9905,
+      "fp_at_0_50": true
+    },
+    {
+      "file": "00001.pdf",
+      "seed_prob": 0.6753,
+      "mask_max": 0.9801,
+      "fp_at_0_50": true
+    },
+    {
+      "file": "00002.pdf",
+      "seed_prob": 0.7007,
+      "mask_max": 0.9902,
+      "fp_at_0_50": true
+    },
+    {
+      "file": "00003.pdf",
+      "seed_prob": 0.6733,
+      "mask_max": 0.9491,
+      "fp_at_0_50": true
+    },
+    {
+      "file": "00004.pdf",
+      "seed_prob": 0.6962,
+      "mask_max": 0.9487,
+      "fp_at_0_50": true
+    },
+    {
+      "file": "00005.pdf",
+      "seed_prob": 0.7104,
+      "mask_max": 0.9681,
+      "fp_at_0_50": true
+    }
+  ],
+  "zero_shot_practice_50": {
+    "n": 50,
+    "pos": 20,
+    "neg": 30,
+    "roc_auc": 0.5358,
+    "pr_auc": 0.4595,
+    "at_0_50": {
+      "f1": 0.5306,
+      "precision": 0.4483,
+      "recall": 0.65,
+      "fpr": 0.5333
+    },
+    "best_f1": {
+      "threshold": 0.22,
+      "f1": 0.5862,
+      "precision": 0.4474,
+      "recall": 0.85,
+      "fpr": 0.7
+    },
+    "mask_peak_roc_auc": 0.5483,
+    "harmless_scan_fpr_at_0_50": 0.5333,
+    "mean_pixel_iou_on_forged": 0.1365
+  },
+  "zero_shot_find_it_again_test": {
+    "n": 218,
+    "pos": 35,
+    "neg": 183,
+    "roc_auc": 0.5411,
+    "pr_auc": 0.2347,
+    "at_0_50": {
+      "f1": 0.2651,
+      "precision": 0.2292,
+      "recall": 0.3143,
+      "fpr": 0.2022
+    },
+    "best_f1": {
+      "threshold": 0.56,
+      "f1": 0.2895,
+      "precision": 0.2683,
+      "recall": 0.3143,
+      "fpr": 0.1639
+    },
+    "mask_peak_roc_auc": 0.5321
+  },
+  "realtext_v2_ref_ceiling": {
+    "n": 46,
+    "pos": 23,
+    "neg": 23,
+    "roc_auc": 0.8223,
+    "pr_auc": 0.8644,
+    "at_0_50": {
+      "f1": 0.7143,
+      "precision": 0.6061,
+      "recall": 0.8696,
+      "fpr": 0.5652
+    },
+    "best_f1": {
+      "threshold": 0.71,
+      "f1": 0.8,
+      "precision": 0.7407,
+      "recall": 0.8696,
+      "fpr": 0.3043
+    },
+    "mask_peak_roc_auc": 0.8393,
+    "mean_pixel_iou_on_forged": 0.2671,
+    "leakage_disclosure": "SEED README states training included vankey/RealText-V2; treat as SOTA reference ceiling, NOT zero-shot."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "model": "StatementGuard-ForensicCNN v3 (RealText-V2 + Bank Dual-Stream)",
+  "license_note": "Code Apache-2.0; RealText-V2 evaluation/research subset is CC-BY-NC-4.0",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "real_train_docs": 94,
+  "real_heldout_test_docs": 46,
+  "train_patches": 1787,
+  "train_seconds": 77.5,
+  "heldout_realtext_roc_auc": 0.7845,
+  "heldout_realtext_pr_auc": 0.7865,
+  "at_0_50": {
+    "f1": 0.7077,
+    "precision": 0.5476,
+    "recall": 1.0
+  },
+  "best_threshold": {
+    "threshold": 0.8,
+    "f1": 0.7636,
+    "precision": 0.6562,
+    "recall": 0.913
+  }
+}

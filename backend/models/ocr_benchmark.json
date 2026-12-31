@@ -1,0 +1,48 @@
+{
+  "results": [
+    {
+      "model": "RapidOCR (ONNX CPU)",
+      "status": "ok",
+      "load_seconds": 0.0,
+      "infer_seconds": 10.98,
+      "peak_vram_mb": 0,
+      "found_spliced_figures": true,
+      "tokens": 89
+    },
+    {
+      "model": "Docling (TableFormer+Heron)",
+      "status": "ok",
+      "infer_seconds": 89.69,
+      "tables_found": 2,
+      "found_clean_balance": false,
+      "excerpt": "## METRO PACIFIC BUSINESS BANK\n\nCommercial Deposit Statement | Treasury Services | Member FDIC\n\n## Harborline Roasters LLC\n\n418 Maritime Way, Suite 220, Seattle, WA 98104\n\nBusiness Checking \u00b7\u00b7\u00b7\u00b7 4821\n\nPage Dates: Oct 12, 2026 - Oct 20, 2026"
+    },
+    {
+      "model": "ibm-granite/granite-docling-258M",
+      "status": "ok",
+      "load_seconds": 5.5,
+      "infer_seconds": 12.2,
+      "peak_vram_mb": 1352.0,
+      "found_spliced_figures": true,
+      "excerpt": "<loc_40><loc_20><loc_232><loc_32>METRO PACIFIC BUSINESS BANK\n<loc_40><loc_36><loc_245><loc_43>Commercial Deposit Statement | Treasury Services | Member FDIC\n<loc_356><loc_31><loc_462><loc_42>October 1, 2026-October 31, 2026\n<loc_39><loc_68>"
+    },
+    {
+      "model": "PaddlePaddle/PaddleOCR-VL",
+      "status": "ok",
+      "load_seconds": 7.9,
+      "infer_seconds": 104.4,
+      "peak_vram_mb": 2129.0,
+      "found_spliced_figures": true,
+      "excerpt": "Metro Pacific Business Bank\\nCommercial Deposit Statement | Page 1 of 3\\nOpening Balance: ,850.00"
+    },
+    {
+      "model": "lightonai/LightOnOCR-2-1B",
+      "status": "ok",
+      "load_seconds": 12.7,
+      "infer_seconds": 1.4,
+      "peak_vram_mb": 2507.0,
+      "found_spliced_figures": false,
+      "excerpt": "This is a placeholder for the actual content of the document."
+    }
+  ]
+}

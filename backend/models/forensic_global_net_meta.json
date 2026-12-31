@@ -1,0 +1,6 @@
+{
+  "arch": "efficientnet_b0",
+  "best_epoch": 11,
+  "val_auc": 0.6715,
+  "train_s": 100.0
+}

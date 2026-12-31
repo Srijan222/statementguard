@@ -1,0 +1,67 @@
+1
+00:00:00,219 --> 00:00:02,914
+AI fakes bank statements, and math still passes.
+
+2
+00:00:02,914 --> 00:00:05,609
+Meet StatementGuard: an open-source, four-layer document firewall.
+
+3
+00:00:05,889 --> 00:00:08,577
+Preset A passes at zero risk. Vector edits
+
+4
+00:00:08,577 --> 00:00:11,265
+trigger PDF and math breaks. Sneaky photo splices?
+
+5
+00:00:11,265 --> 00:00:13,953
+Caught by CNN and ELA at seven-point-five sigma.
+
+6
+00:00:14,233 --> 00:00:16,907
+Missing page? LangGraph fires a Taglish WhatsApp chase, merges
+
+7
+00:00:16,907 --> 00:00:19,581
+page two, and flips live to Pass in seconds.
+
+8
+00:00:19,861 --> 00:00:23,538
+Built on permissive DualNet R3, ten-channel UNet
+
+9
+00:00:23,538 --> 00:00:27,216
+R14c, and MIT ADCD-Net — trained across
+
+10
+00:00:27,216 --> 00:00:30,893
+RealText, TDoc-2.8M, KORIE, FIA, and isolated AIForge-Doc-v2.
+
+11
+00:00:31,174 --> 00:00:34,942
+Across twenty-three rounds with five loss upgrades — Soft-Diff,
+
+12
+00:00:34,942 --> 00:00:38,711
+Group-DRO, SymKL, pAUC, and L2-SP — error dropped five-point-three-X,
+
+13
+00:00:38,711 --> 00:00:42,479
+and false positives fell fifty-point-seven to thirty-one-point-three percent.
+
+14
+00:00:42,760 --> 00:00:47,255
+Verified: Bankstatemently and AgamiAI one hundred percent,
+
+15
+00:00:47,255 --> 00:00:51,749
+RealText-V2 zero-point-nine-eight-four-nine, TDoc zero-point-nine-two, AIForge zero-point-eight-seven-seven.
+
+16
+00:00:52,030 --> 00:00:54,745
+Exact Decimal math. Zero AGPL. Eighty-six
+
+17
+00:00:54,745 --> 00:00:57,461
+megabytes. Open-source underwriting, ready today.

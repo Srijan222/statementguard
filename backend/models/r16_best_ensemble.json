@@ -1,0 +1,54 @@
+{
+  "r16_full_features": [
+    "R3_TTA",
+    "R9",
+    "R15_ADCD_FT",
+    "R10"
+  ],
+  "best_C": 0.05,
+  "coefs": {
+    "R3_TTA": 0.4971,
+    "R9": 0.5602,
+    "R15_ADCD_FT": 0.2009,
+    "R10": 0.4711
+  },
+  "val_5fold_cv_auc": 0.9948,
+  "rt_v2_test_46": {
+    "roc_auc": 0.9773,
+    "pr_auc": 0.9812,
+    "brier": 0.0892,
+    "ece": 0.1816,
+    "at_val_fpr12": {
+      "f1": 0.875,
+      "precision": 0.84,
+      "recall": 0.913,
+      "fpr": 0.1739
+    }
+  },
+  "r16_2model_r3tta_plus_r15": {
+    "val_5fold_cv_auc": 0.984,
+    "coefs": {
+      "R3_TTA": 1.9877,
+      "R15_ADCD_FT": 0.5034
+    },
+    "rt_v2_test_roc": 0.9868,
+    "rt_v2_test_pr": 0.987,
+    "rt_v2_test_brier": 0.0799,
+    "rt_v2_test_ece": 0.1749,
+    "at_val_fpr12": {
+      "f1": 0.92,
+      "prec": 0.8519,
+      "rec": 1.0,
+      "fpr": 0.1739
+    }
+  },
+  "equal_blend_adcd_zs_plus_r15_no_tuning": {
+    "practice_50_auc": 0.66,
+    "fia_test_218_auc": 0.6084
+  },
+  "equal_tri_paradigm_r3tta_adcdzs_r15_no_tuning": {
+    "rt_v2_test_46_auc": 0.7637,
+    "practice_50_auc": 0.6833,
+    "fia_test_218_auc": 0.5766
+  }
+}

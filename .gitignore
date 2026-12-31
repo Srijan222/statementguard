@@ -1,0 +1,51 @@
+# Python / uv
+backend/.venv/
+backend/.artifacts/
+backend/.pytest_cache/
+backend/.env
+backend/.env.*
+!backend/.env.example
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets / credentials
+.modal.toml
+*.pem
+*.key
+*.token
+
+# Large datasets, model weights & caches (never commit to git)
+backend/benchmarks/
+backend/models/**/*.pt
+backend/models/**/*.pth
+backend/models/**/*.pkl
+backend/models/**/*.onnx
+backend/models/**/*.safetensors
+backend/models/**/*.bin
+backend/models/**/*.npz
+backend/models/adcd_net/
+backend/models/rise9/
+backend/models/docshield_bank_lora/
+*.zip
+*.tar.zst
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+frontend/.env.*
+!frontend/.env.example
+frontend/out/
+
+# Root video exports (clean 59s promo lives in docs/media/StatementGuard_60s_Promo.mp4)
+/StatementGuard_60s_Promo.mp4
+/StatementGuard_60s_Promo.srt
+/StatementGuard_Kita_60s_Promo.mp4
+/StatementGuard_Walkthrough.mp4
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

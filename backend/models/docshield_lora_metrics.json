@@ -1,0 +1,95 @@
+{
+  "base_model": "vankey/DocShield-0.8B",
+  "adapter_path": "models/docshield_bank_lora",
+  "license": "Apache-2.0",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "target_modules": [
+    "down_proj",
+    "gate_proj",
+    "in_proj_qkv",
+    "k_proj",
+    "o_proj",
+    "out_proj",
+    "q_proj",
+    "up_proj",
+    "v_proj"
+  ],
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "epochs": 4,
+  "train_samples": 72,
+  "test_samples": 20,
+  "train_loss_history": [
+    0.605,
+    0.1306,
+    0.1063,
+    0.0898
+  ],
+  "train_seconds": 429.4,
+  "peak_vram_mb": 4149.0,
+  "total_seconds": 583.3,
+  "before_zero_shot": {
+    "label": "zero_shot_before",
+    "samples": 20,
+    "accuracy": 0.5,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6667,
+    "mean_box_iou": 0.0,
+    "tp": 10,
+    "tn": 0,
+    "fp": 10,
+    "fn": 0,
+    "eval_seconds": 172.7
+  },
+  "after_lora": {
+    "label": "lora_after",
+    "samples": 20,
+    "accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "mean_box_iou": 0.0,
+    "tp": 0,
+    "tn": 10,
+    "fp": 0,
+    "fn": 10,
+    "eval_seconds": 98.9
+  },
+  "real_presets_before": {
+    "preset_a_p1": {
+      "pred_forged": true,
+      "risk_score": 47,
+      "box": [
+        1040,
+        364,
+        1150,
+        400
+      ]
+    },
+    "preset_c": {
+      "pred_forged": true,
+      "risk_score": 47,
+      "box": [
+        1040,
+        510,
+        1150,
+        545
+      ]
+    }
+  },
+  "real_presets_after": {
+    "preset_a_p1": {
+      "pred_forged": false,
+      "risk_score": 5,
+      "box": null,
+      "raw": "[Conclusion]: AUTHENTIC\n[RISK_SCORE]: 5\n[TAMPER_TYPE]: NONE\nReason: Uniform compression and residual characteristics across all statement regions."
+    },
+    "preset_c": {
+      "pred_forged": false,
+      "risk_score": 5,
+      "box": null,
+      "raw": "[Conclusion]: AUTHENTIC\n[RISK_SCORE]: 5\n[TAMPER_TYPE]: NONE\nReason: Uniform compression and residual characteristics across all statement regions."
+    }
+  }
+}

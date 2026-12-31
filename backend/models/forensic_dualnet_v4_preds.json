@@ -1,0 +1,1203 @@
+{
+  "val": [
+    {
+      "sample_id": "GenText_Forensic_00000588",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9905874133110046,
+      "top3": 0.9894229769706726,
+      "top5": 0.9889765977859497,
+      "p95": 0.9830850958824158
+    },
+    {
+      "sample_id": "GenText_Forensic_00001463",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.977022647857666,
+      "top3": 0.9403281211853027,
+      "top5": 0.9117924571037292,
+      "p95": 0.7802965641021729
+    },
+    {
+      "sample_id": "GenText_Forensic_00001801",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9875683188438416,
+      "top3": 0.9821779131889343,
+      "top5": 0.9798706769943237,
+      "p95": 0.9571815133094788
+    },
+    {
+      "sample_id": "GenText_Forensic_00001544",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9808759689331055,
+      "top3": 0.9791343808174133,
+      "top5": 0.9760192036628723,
+      "p95": 0.9343058466911316
+    },
+    {
+      "sample_id": "GenText_Forensic_00000373",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9875683188438416,
+      "top3": 0.9875683188438416,
+      "top5": 0.9875682592391968,
+      "p95": 0.9809849262237549
+    },
+    {
+      "sample_id": "GenText_Forensic_00001608",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9935117363929749,
+      "top3": 0.9932258725166321,
+      "top5": 0.9929031133651733,
+      "p95": 0.984068751335144
+    },
+    {
+      "sample_id": "GenText_Forensic_00001078",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9875683188438416,
+      "top3": 0.9808042645454407,
+      "top5": 0.9752349853515625,
+      "p95": 0.9351148009300232
+    },
+    {
+      "sample_id": "GenText_Forensic_00005861",
+      "is_forged": true,
+      "language_code": "zh",
+      "max": 0.9883127808570862,
+      "top3": 0.9868707656860352,
+      "top5": 0.9860291481018066,
+      "p95": 0.9793540239334106
+    },
+    {
+      "sample_id": "GenText_Forensic_00015505",
+      "is_forged": true,
+      "language_code": "id",
+      "max": 0.9835969805717468,
+      "top3": 0.9826300740242004,
+      "top5": 0.9817503094673157,
+      "p95": 0.976431667804718
+    },
+    {
+      "sample_id": "GenText_Forensic_00001256",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9908744096755981,
+      "top3": 0.9824409484863281,
+      "top5": 0.9769495129585266,
+      "p95": 0.9119439125061035
+    },
+    {
+      "sample_id": "GenText_Forensic_00015538",
+      "is_forged": true,
+      "language_code": "id",
+      "max": 0.985496461391449,
+      "top3": 0.984721839427948,
+      "top5": 0.9834607243537903,
+      "p95": 0.9769466519355774
+    },
+    {
+      "sample_id": "GenText_Forensic_00001304",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9744347929954529,
+      "top3": 0.9505031704902649,
+      "top5": 0.9327740669250488,
+      "p95": 0.5325736403465271
+    },
+    {
+      "sample_id": "GenText_Forensic_00001380",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9835969805717468,
+      "top3": 0.9828986525535583,
+      "top5": 0.9815322756767273,
+      "p95": 0.9523736238479614
+    },
+    {
+      "sample_id": "GenText_Forensic_00012599",
+      "is_forged": true,
+      "language_code": "ms",
+      "max": 0.9811668992042542,
+      "top3": 0.9720873236656189,
+      "top5": 0.9671554565429688,
+      "p95": 0.8766459226608276
+    },
+    {
+      "sample_id": "GenText_Forensic_00012890",
+      "is_forged": true,
+      "language_code": "ms",
+      "max": 0.9924227595329285,
+      "top3": 0.9911515116691589,
+      "top5": 0.9895237684249878,
+      "p95": 0.9819857478141785
+    },
+    {
+      "sample_id": "GenText_Forensic_00000870",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9935117363929749,
+      "top3": 0.9924625754356384,
+      "top5": 0.9910640716552734,
+      "p95": 0.9818867444992065
+    },
+    {
+      "sample_id": "GenText_Forensic_00014929",
+      "is_forged": true,
+      "language_code": "id",
+      "max": 0.9886682629585266,
+      "top3": 0.9876752495765686,
+      "top5": 0.9865232706069946,
+      "p95": 0.981552243232727
+    },
+    {
+      "sample_id": "GenText_Forensic_00005116",
+      "is_forged": true,
+      "language_code": "zh",
+      "max": 0.985496461391449,
+      "top3": 0.9836492538452148,
+      "top5": 0.982361912727356,
+      "p95": 0.9445829391479492
+    },
+    {
+      "sample_id": "GenText_Forensic_00001860",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9879462122917175,
+      "top3": 0.9858453869819641,
+      "top5": 0.9823152422904968,
+      "p95": 0.9641001224517822
+    },
+    {
+      "sample_id": "GenText_Forensic_00001486",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.985496461391449,
+      "top3": 0.9828526973724365,
+      "top5": 0.9721539616584778,
+      "p95": 0.8003985285758972
+    },
+    {
+      "sample_id": "GenText_Forensic_00000275",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9902915358543396,
+      "top3": 0.9880743026733398,
+      "top5": 0.9831470251083374,
+      "p95": 0.9615874290466309
+    },
+    {
+      "sample_id": "GenText_Forensic_00012684",
+      "is_forged": true,
+      "language_code": "ms",
+      "max": 0.985496461391449,
+      "top3": 0.9850382804870605,
+      "top5": 0.9846604466438293,
+      "p95": 0.9508782029151917
+    },
+    {
+      "sample_id": "GenText_Forensic_00000128",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9924227595329285,
+      "top3": 0.991466224193573,
+      "top5": 0.9904159307479858,
+      "p95": 0.9845458269119263
+    },
+    {
+      "sample_id": "GenText_Forensic_00001934",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9808759689331055,
+      "top3": 0.9769286513328552,
+      "top5": 0.9752062559127808,
+      "p95": 0.9188639521598816
+    },
+    {
+      "sample_id": "GenText_Forensic_00001592",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9845753908157349,
+      "top3": 0.9828177094459534,
+      "top5": 0.9779108762741089,
+      "p95": 0.9085137844085693
+    },
+    {
+      "sample_id": "GenText_Forensic_00012055",
+      "is_forged": true,
+      "language_code": "ms",
+      "max": 0.9875683188438416,
+      "top3": 0.9869028925895691,
+      "top5": 0.9858754873275757,
+      "p95": 0.981152355670929
+    },
+    {
+      "sample_id": "GenText_Forensic_00015629",
+      "is_forged": true,
+      "language_code": "id",
+      "max": 0.9875683188438416,
+      "top3": 0.9861825108528137,
+      "top5": 0.9839337468147278,
+      "p95": 0.9790195822715759
+    },
+    {
+      "sample_id": "GenText_Forensic_00001333",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.985496461391449,
+      "top3": 0.9306764602661133,
+      "top5": 0.8823568224906921,
+      "p95": 0.6784960627555847
+    },
+    {
+      "sample_id": "GenText_Forensic_00001798",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9755768775939941,
+      "top3": 0.97201007604599,
+      "top5": 0.9706535339355469,
+      "p95": 0.6529942750930786
+    },
+    {
+      "sample_id": "GenText_Forensic_00001671",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9863631129264832,
+      "top3": 0.984172523021698,
+      "top5": 0.9807620048522949,
+      "p95": 0.8968902230262756
+    },
+    {
+      "sample_id": "GenText_Forensic_00000569",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9890130758285522,
+      "top3": 0.9865555167198181,
+      "top5": 0.9825228452682495,
+      "p95": 0.9246259927749634
+    },
+    {
+      "sample_id": "GenText_Forensic_00009591",
+      "is_forged": true,
+      "language_code": "th",
+      "max": 0.985042929649353,
+      "top3": 0.9845706820487976,
+      "top5": 0.9839764833450317,
+      "p95": 0.9757562279701233
+    },
+    {
+      "sample_id": "GenText_Forensic_00000029",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9790357351303101,
+      "top3": 0.9731981158256531,
+      "top5": 0.9642254114151001,
+      "p95": 0.9658769965171814
+    },
+    {
+      "sample_id": "GenText_Forensic_00001575",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9820137619972229,
+      "top3": 0.980313777923584,
+      "top5": 0.9784907102584839,
+      "p95": 0.9297409057617188
+    },
+    {
+      "sample_id": "GenText_Forensic_00000356",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9902915358543396,
+      "top3": 0.9863302111625671,
+      "top5": 0.9762385487556458,
+      "p95": 0.9750156998634338
+    },
+    {
+      "sample_id": "GenText_Forensic_00001363",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9871788024902344,
+      "top3": 0.9869111180305481,
+      "top5": 0.9866918325424194,
+      "p95": 0.9826629757881165
+    },
+    {
+      "sample_id": "GenText_Forensic_00001362",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9845753908157349,
+      "top3": 0.984088659286499,
+      "top5": 0.983473002910614,
+      "p95": 0.9806448817253113
+    },
+    {
+      "sample_id": "GenText_Forensic_00000524",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9879462122917175,
+      "top3": 0.9825088381767273,
+      "top5": 0.9686691164970398,
+      "p95": 0.5923542380332947
+    },
+    {
+      "sample_id": "GenText_Forensic_00015663",
+      "is_forged": true,
+      "language_code": "id",
+      "max": 0.9886682629585266,
+      "top3": 0.9884312748908997,
+      "top5": 0.9878450632095337,
+      "p95": 0.985042929649353
+    },
+    {
+      "sample_id": "GenText_Forensic_00004132",
+      "is_forged": true,
+      "language_code": "zh",
+      "max": 0.9863631129264832,
+      "top3": 0.9856249690055847,
+      "top5": 0.9848107099533081,
+      "p95": 0.9665589928627014
+    },
+    {
+      "sample_id": "GenText_Forensic_00001992",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9879462122917175,
+      "top3": 0.9865667819976807,
+      "top5": 0.9855774641036987,
+      "p95": 0.9745489954948425
+    },
+    {
+      "sample_id": "GenText_Forensic_00000357",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9740425944328308,
+      "top3": 0.9616489410400391,
+      "top5": 0.9543191194534302,
+      "p95": 0.9109185934066772
+    },
+    {
+      "sample_id": "GenText_Forensic_00012638",
+      "is_forged": true,
+      "language_code": "ms",
+      "max": 0.9908744096755981,
+      "top3": 0.9884066581726074,
+      "top5": 0.9876720309257507,
+      "p95": 0.9840936064720154
+    },
+    {
+      "sample_id": "GenText_Forensic_00009322",
+      "is_forged": true,
+      "language_code": "th",
+      "max": 0.9886682629585266,
+      "top3": 0.9879350066184998,
+      "top5": 0.9876325726509094,
+      "p95": 0.9845753908157349
+    },
+    {
+      "sample_id": "GenText_Forensic_00016623",
+      "is_forged": false,
+      "language_code": "id",
+      "max": 0.8449215292930603,
+      "top3": 0.7801878452301025,
+      "top5": 0.6986281275749207,
+      "p95": 0.16411365568637848
+    },
+    {
+      "sample_id": "GenText_Forensic_00002653",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.985496461391449,
+      "top3": 0.984556257724762,
+      "top5": 0.9840701818466187,
+      "p95": 0.9812788963317871
+    },
+    {
+      "sample_id": "GenText_Forensic_00002789",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9875683188438416,
+      "top3": 0.9871748089790344,
+      "top5": 0.9862772822380066,
+      "p95": 0.8964730501174927
+    },
+    {
+      "sample_id": "GenText_Forensic_00016184",
+      "is_forged": false,
+      "language_code": "id",
+      "max": 0.6645402908325195,
+      "top3": 0.6241040825843811,
+      "top5": 0.5430835485458374,
+      "p95": 0.1993633210659027
+    },
+    {
+      "sample_id": "GenText_Forensic_00002301",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9890130758285522,
+      "top3": 0.9876481890678406,
+      "top5": 0.9866968393325806,
+      "p95": 0.9703518748283386
+    },
+    {
+      "sample_id": "GenText_Forensic_00016196",
+      "is_forged": false,
+      "language_code": "id",
+      "max": 0.9863631129264832,
+      "top3": 0.9856341481208801,
+      "top5": 0.9847918748855591,
+      "p95": 0.9298392534255981
+    },
+    {
+      "sample_id": "GenText_Forensic_00013245",
+      "is_forged": false,
+      "language_code": "ms",
+      "max": 0.9005298018455505,
+      "top3": 0.8109771609306335,
+      "top5": 0.7397297620773315,
+      "p95": 0.17615774273872375
+    },
+    {
+      "sample_id": "GenText_Forensic_00019216",
+      "is_forged": false,
+      "language_code": "ar",
+      "max": 0.9787126779556274,
+      "top3": 0.9328422546386719,
+      "top5": 0.9173177480697632,
+      "p95": 0.8410123586654663
+    },
+    {
+      "sample_id": "GenText_Forensic_00010415",
+      "is_forged": false,
+      "language_code": "th",
+      "max": 0.8774768114089966,
+      "top3": 0.7786895632743835,
+      "top5": 0.7384325265884399,
+      "p95": 0.316407173871994
+    },
+    {
+      "sample_id": "GenText_Forensic_00002914",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.7325918078422546,
+      "top3": 0.6427860856056213,
+      "top5": 0.5870479941368103,
+      "p95": 0.4461234509944916
+    },
+    {
+      "sample_id": "GenText_Forensic_00013206",
+      "is_forged": false,
+      "language_code": "ms",
+      "max": 0.9740425944328308,
+      "top3": 0.9740425944328308,
+      "top5": 0.9740425944328308,
+      "p95": 0.9725576639175415
+    },
+    {
+      "sample_id": "GenText_Forensic_00016299",
+      "is_forged": false,
+      "language_code": "id",
+      "max": 0.9136765599250793,
+      "top3": 0.8270910382270813,
+      "top5": 0.6616753339767456,
+      "p95": 0.3278982639312744
+    },
+    {
+      "sample_id": "GenText_Forensic_00018694",
+      "is_forged": false,
+      "language_code": "ar",
+      "max": 0.982557475566864,
+      "top3": 0.9775021076202393,
+      "top5": 0.9735913276672363,
+      "p95": 0.930837094783783
+    },
+    {
+      "sample_id": "GenText_Forensic_00002965",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9773707389831543,
+      "top3": 0.9712123870849609,
+      "top5": 0.9601880311965942,
+      "p95": 0.1404641717672348
+    },
+    {
+      "sample_id": "GenText_Forensic_00010479",
+      "is_forged": false,
+      "language_code": "th",
+      "max": 0.8529354333877563,
+      "top3": 0.7538411617279053,
+      "top5": 0.7224321365356445,
+      "p95": 0.4245079457759857
+    },
+    {
+      "sample_id": "GenText_Forensic_00013543",
+      "is_forged": false,
+      "language_code": "ms",
+      "max": 0.9504110217094421,
+      "top3": 0.9201586842536926,
+      "top5": 0.888665497303009,
+      "p95": 0.777959942817688
+    },
+    {
+      "sample_id": "GenText_Forensic_00002903",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9805806875228882,
+      "top3": 0.9784339070320129,
+      "top5": 0.9748822450637817,
+      "p95": 0.9569467902183533
+    },
+    {
+      "sample_id": "GenText_Forensic_00016319",
+      "is_forged": false,
+      "language_code": "id",
+      "max": 0.9184802770614624,
+      "top3": 0.8076384663581848,
+      "top5": 0.7270700335502625,
+      "p95": 0.2726965546607971
+    },
+    {
+      "sample_id": "GenText_Forensic_00002206",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.7905303239822388,
+      "top3": 0.7040732502937317,
+      "top5": 0.6147468686103821,
+      "p95": 0.39658573269844055
+    },
+    {
+      "sample_id": "GenText_Forensic_00002108",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9728307723999023,
+      "top3": 0.9693658351898193,
+      "top5": 0.9637300372123718,
+      "p95": 0.903538167476654
+    },
+    {
+      "sample_id": "GenText_Forensic_00002024",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9314625263214111,
+      "top3": 0.8278784155845642,
+      "top5": 0.5846170783042908,
+      "p95": 0.2074185013771057
+    },
+    {
+      "sample_id": "GenText_Forensic_00002165",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9799765348434448,
+      "top3": 0.9720761179924011,
+      "top5": 0.9603970646858215,
+      "p95": 0.7017130851745605
+    },
+    {
+      "sample_id": "GenText_Forensic_00002669",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9518632292747498,
+      "top3": 0.9190194606781006,
+      "top5": 0.8929721713066101,
+      "p95": 0.864330530166626
+    },
+    {
+      "sample_id": "GenText_Forensic_00006088",
+      "is_forged": false,
+      "language_code": "zh",
+      "max": 0.9518632292747498,
+      "top3": 0.9440681338310242,
+      "top5": 0.9133149981498718,
+      "p95": 0.5540822744369507
+    },
+    {
+      "sample_id": "GenText_Forensic_00016596",
+      "is_forged": false,
+      "language_code": "id",
+      "max": 0.9845753908157349,
+      "top3": 0.9844147562980652,
+      "top5": 0.9839852452278137,
+      "p95": 0.9796676635742188
+    },
+    {
+      "sample_id": "GenText_Forensic_00002339",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.8407825827598572,
+      "top3": 0.8372198939323425,
+      "top5": 0.8189430236816406,
+      "p95": 0.45849883556365967
+    },
+    {
+      "sample_id": "GenText_Forensic_00013476",
+      "is_forged": false,
+      "language_code": "ms",
+      "max": 0.9702399373054504,
+      "top3": 0.6925230026245117,
+      "top5": 0.5222845673561096,
+      "p95": 0.15941143035888672
+    },
+    {
+      "sample_id": "GenText_Forensic_00006096",
+      "is_forged": false,
+      "language_code": "zh",
+      "max": 0.8509646654129028,
+      "top3": 0.7236447334289551,
+      "top5": 0.6239892244338989,
+      "p95": 0.20157845318317413
+    },
+    {
+      "sample_id": "GenText_Forensic_00002331",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9653811454772949,
+      "top3": 0.9225995540618896,
+      "top5": 0.8771485090255737,
+      "p95": 0.21391348540782928
+    },
+    {
+      "sample_id": "GenText_Forensic_00019278",
+      "is_forged": false,
+      "language_code": "ar",
+      "max": 0.9867772459983826,
+      "top3": 0.9829742312431335,
+      "top5": 0.9808014035224915,
+      "p95": 0.9718993306159973
+    },
+    {
+      "sample_id": "GenText_Forensic_00006392",
+      "is_forged": false,
+      "language_code": "zh",
+      "max": 0.9230391979217529,
+      "top3": 0.8273856043815613,
+      "top5": 0.7390264272689819,
+      "p95": 0.33260050415992737
+    },
+    {
+      "sample_id": "GenText_Forensic_00002829",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9626730680465698,
+      "top3": 0.9284886717796326,
+      "top5": 0.8534343838691711,
+      "p95": 0.5093466639518738
+    },
+    {
+      "sample_id": "GenText_Forensic_00016505",
+      "is_forged": false,
+      "language_code": "id",
+      "max": 0.9046505093574524,
+      "top3": 0.8532058596611023,
+      "top5": 0.7765758037567139,
+      "p95": 0.1623968780040741
+    },
+    {
+      "sample_id": "GenText_Forensic_00016148",
+      "is_forged": false,
+      "language_code": "id",
+      "max": 0.854884684085846,
+      "top3": 0.7400107383728027,
+      "top5": 0.7170358896255493,
+      "p95": 0.17392118275165558
+    },
+    {
+      "sample_id": "GenText_Forensic_00010558",
+      "is_forged": false,
+      "language_code": "th",
+      "max": 0.9196425676345825,
+      "top3": 0.900545597076416,
+      "top5": 0.8657591938972473,
+      "p95": 0.5455278754234314
+    },
+    {
+      "sample_id": "GenText_Forensic_00002999",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9817357659339905,
+      "top3": 0.9632226824760437,
+      "top5": 0.9595200419425964,
+      "p95": 0.5588085651397705
+    },
+    {
+      "sample_id": "GenText_Forensic_00013833",
+      "is_forged": false,
+      "language_code": "ms",
+      "max": 0.9871788024902344,
+      "top3": 0.9869111180305481,
+      "top5": 0.9868575930595398,
+      "p95": 0.9729406237602234
+    },
+    {
+      "sample_id": "GenText_Forensic_00002409",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9802808165550232,
+      "top3": 0.9765480160713196,
+      "top5": 0.9743791818618774,
+      "p95": 0.95643550157547
+    },
+    {
+      "sample_id": "GenText_Forensic_00013055",
+      "is_forged": false,
+      "language_code": "ms",
+      "max": 0.9324532747268677,
+      "top3": 0.8825743794441223,
+      "top5": 0.8314691781997681,
+      "p95": 0.34841203689575195
+    },
+    {
+      "sample_id": "GenText_Forensic_00002235",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.982557475566864,
+      "top3": 0.981412947177887,
+      "top5": 0.980129063129425,
+      "p95": 0.9334658980369568
+    },
+    {
+      "sample_id": "GenText_Forensic_00006694",
+      "is_forged": false,
+      "language_code": "zh",
+      "max": 0.9609517455101013,
+      "top3": 0.9136483073234558,
+      "top5": 0.8821331858634949,
+      "p95": 0.7662936449050903
+    },
+    {
+      "sample_id": "GenText_Forensic_00002352",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9136765599250793,
+      "top3": 0.8884801864624023,
+      "top5": 0.8744556307792664,
+      "p95": 0.2128550112247467
+    },
+    {
+      "sample_id": "GenText_Forensic_00016165",
+      "is_forged": false,
+      "language_code": "id",
+      "max": 0.6876299977302551,
+      "top3": 0.5985952019691467,
+      "top5": 0.5126915574073792,
+      "p95": 0.22000710666179657
+    }
+  ],
+  "test": [
+    {
+      "sample_id": "GenText_Forensic_00001609",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9859364032745361,
+      "top3": 0.985491931438446,
+      "top5": 0.9852188229560852,
+      "p95": 0.9835969805717468
+    },
+    {
+      "sample_id": "GenText_Forensic_00001179",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9890130758285522,
+      "top3": 0.9885461926460266,
+      "top5": 0.9883062243461609,
+      "p95": 0.9859364032745361
+    },
+    {
+      "sample_id": "GenText_Forensic_00000374",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9899863600730896,
+      "top3": 0.9892225861549377,
+      "top5": 0.9890009164810181,
+      "p95": 0.9886682629585266
+    },
+    {
+      "sample_id": "GenText_Forensic_00000251",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9863631129264832,
+      "top3": 0.9845190048217773,
+      "top5": 0.982640266418457,
+      "p95": 0.8871921300888062
+    },
+    {
+      "sample_id": "GenText_Forensic_00001922",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9840936064720154,
+      "top3": 0.9818956255912781,
+      "top5": 0.9772332906723022,
+      "p95": 0.9019206762313843
+    },
+    {
+      "sample_id": "GenText_Forensic_00000584",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9711290597915649,
+      "top3": 0.9684844017028809,
+      "top5": 0.9641286730766296,
+      "p95": 0.9561771750450134
+    },
+    {
+      "sample_id": "GenText_Forensic_00000572",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9911527037620544,
+      "top3": 0.9910599589347839,
+      "top5": 0.9898743629455566,
+      "p95": 0.9684287309646606
+    },
+    {
+      "sample_id": "GenText_Forensic_00000944",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9867772459983826,
+      "top3": 0.9863589406013489,
+      "top5": 0.9861019253730774,
+      "p95": 0.9493997693061829
+    },
+    {
+      "sample_id": "GenText_Forensic_00000254",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9886682629585266,
+      "top3": 0.9880609512329102,
+      "top5": 0.987296462059021,
+      "p95": 0.982557475566864
+    },
+    {
+      "sample_id": "GenText_Forensic_00000792",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9859364032745361,
+      "top3": 0.9843564033508301,
+      "top5": 0.9822918176651001,
+      "p95": 0.9618773460388184
+    },
+    {
+      "sample_id": "GenText_Forensic_00001981",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9911527037620544,
+      "top3": 0.9907729029655457,
+      "top5": 0.9901317358016968,
+      "p95": 0.9809050559997559
+    },
+    {
+      "sample_id": "GenText_Forensic_00015184",
+      "is_forged": true,
+      "language_code": "id",
+      "max": 0.9879462122917175,
+      "top3": 0.9873008131980896,
+      "top5": 0.9866670370101929,
+      "p95": 0.9820137619972229
+    },
+    {
+      "sample_id": "GenText_Forensic_00000070",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9863631129264832,
+      "top3": 0.9806210398674011,
+      "top5": 0.9727487564086914,
+      "p95": 0.9059898257255554
+    },
+    {
+      "sample_id": "GenText_Forensic_00001289",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9658995866775513,
+      "top3": 0.9606577754020691,
+      "top5": 0.955146312713623,
+      "p95": 0.8076924681663513
+    },
+    {
+      "sample_id": "GenText_Forensic_00000585",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9773707389831543,
+      "top3": 0.9671706557273865,
+      "top5": 0.9577611684799194,
+      "p95": 0.8934157490730286
+    },
+    {
+      "sample_id": "GenText_Forensic_00015165",
+      "is_forged": true,
+      "language_code": "id",
+      "max": 0.9886682629585266,
+      "top3": 0.9860861301422119,
+      "top5": 0.9849880933761597,
+      "p95": 0.9783847332000732
+    },
+    {
+      "sample_id": "GenText_Forensic_00000099",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9736446738243103,
+      "top3": 0.9478215575218201,
+      "top5": 0.9145978093147278,
+      "p95": 0.7389951944351196
+    },
+    {
+      "sample_id": "GenText_Forensic_00001273",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9871788024902344,
+      "top3": 0.98589688539505,
+      "top5": 0.9853683710098267,
+      "p95": 0.9812237620353699
+    },
+    {
+      "sample_id": "GenText_Forensic_00000124",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9871788024902344,
+      "top3": 0.9859060645103455,
+      "top5": 0.9849824905395508,
+      "p95": 0.9824487566947937
+    },
+    {
+      "sample_id": "GenText_Forensic_00000964",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.982557475566864,
+      "top3": 0.9817173480987549,
+      "top5": 0.9800411462783813,
+      "p95": 0.940962553024292
+    },
+    {
+      "sample_id": "GenText_Forensic_00000628",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.982557475566864,
+      "top3": 0.9815942645072937,
+      "top5": 0.9763456583023071,
+      "p95": 0.8213867545127869
+    },
+    {
+      "sample_id": "GenText_Forensic_00015744",
+      "is_forged": true,
+      "language_code": "id",
+      "max": 0.9928786158561707,
+      "top3": 0.988773763179779,
+      "top5": 0.9865944981575012,
+      "p95": 0.9736446738243103
+    },
+    {
+      "sample_id": "GenText_Forensic_00000353",
+      "is_forged": true,
+      "language_code": "en",
+      "max": 0.9902915358543396,
+      "top3": 0.9894357323646545,
+      "top5": 0.9890576601028442,
+      "p95": 0.985496461391449
+    },
+    {
+      "sample_id": "GenText_Forensic_00002761",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.8344069123268127,
+      "top3": 0.8192529678344727,
+      "top5": 0.8103114366531372,
+      "p95": 0.6423234343528748
+    },
+    {
+      "sample_id": "GenText_Forensic_00002136",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9863631129264832,
+      "top3": 0.9848451614379883,
+      "top5": 0.9840356111526489,
+      "p95": 0.9740815162658691
+    },
+    {
+      "sample_id": "GenText_Forensic_00002370",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9532750844955444,
+      "top3": 0.882038414478302,
+      "top5": 0.8569259643554688,
+      "p95": 0.8020269870758057
+    },
+    {
+      "sample_id": "GenText_Forensic_00002411",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9643214344978333,
+      "top3": 0.886049747467041,
+      "top5": 0.8318406939506531,
+      "p95": 0.4897669851779938
+    },
+    {
+      "sample_id": "GenText_Forensic_00013266",
+      "is_forged": false,
+      "language_code": "ms",
+      "max": 0.9787126779556274,
+      "top3": 0.9719370007514954,
+      "top5": 0.9635186195373535,
+      "p95": 0.8534992337226868
+    },
+    {
+      "sample_id": "GenText_Forensic_00002584",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9867772459983826,
+      "top3": 0.9849091172218323,
+      "top5": 0.9831777811050415,
+      "p95": 0.9554335474967957
+    },
+    {
+      "sample_id": "GenText_Forensic_00002986",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9787126779556274,
+      "top3": 0.9553043246269226,
+      "top5": 0.9363285899162292,
+      "p95": 0.5728181600570679
+    },
+    {
+      "sample_id": "GenText_Forensic_00002280",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9793540239334106,
+      "top3": 0.9743437767028809,
+      "top5": 0.966317355632782,
+      "p95": 0.7945536971092224
+    },
+    {
+      "sample_id": "GenText_Forensic_00016752",
+      "is_forged": false,
+      "language_code": "id",
+      "max": 0.9817357659339905,
+      "top3": 0.938038170337677,
+      "top5": 0.8375192880630493,
+      "p95": 0.3506135940551758
+    },
+    {
+      "sample_id": "GenText_Forensic_00002174",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9783847332000732,
+      "top3": 0.9688448905944824,
+      "top5": 0.9593571424484253,
+      "p95": 0.7897329330444336
+    },
+    {
+      "sample_id": "GenText_Forensic_00002973",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.722527027130127,
+      "top3": 0.6372479796409607,
+      "top5": 0.5475620031356812,
+      "p95": 0.17039935290813446
+    },
+    {
+      "sample_id": "GenText_Forensic_00002902",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9399133324623108,
+      "top3": 0.9081793427467346,
+      "top5": 0.8371438980102539,
+      "p95": 0.28599271178245544
+    },
+    {
+      "sample_id": "GenText_Forensic_00002439",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9790357351303101,
+      "top3": 0.9750235676765442,
+      "top5": 0.9709512591362,
+      "p95": 0.5826594829559326
+    },
+    {
+      "sample_id": "GenText_Forensic_00002660",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9783847332000732,
+      "top3": 0.9538423418998718,
+      "top5": 0.9399116635322571,
+      "p95": 0.8605477213859558
+    },
+    {
+      "sample_id": "GenText_Forensic_00016538",
+      "is_forged": false,
+      "language_code": "id",
+      "max": 0.9763104915618896,
+      "top3": 0.9487511515617371,
+      "top5": 0.9011761546134949,
+      "p95": 0.2608533799648285
+    },
+    {
+      "sample_id": "GenText_Forensic_00002678",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.8489722013473511,
+      "top3": 0.7107188105583191,
+      "top5": 0.5968756675720215,
+      "p95": 0.3890821933746338
+    },
+    {
+      "sample_id": "GenText_Forensic_00002883",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.957277774810791,
+      "top3": 0.8694027066230774,
+      "top5": 0.7717627286911011,
+      "p95": 0.25581488013267517
+    },
+    {
+      "sample_id": "GenText_Forensic_00002687",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9458011984825134,
+      "top3": 0.9438851475715637,
+      "top5": 0.9366321563720703,
+      "p95": 0.23093721270561218
+    },
+    {
+      "sample_id": "GenText_Forensic_00002811",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9230391979217529,
+      "top3": 0.8487876057624817,
+      "top5": 0.7921990752220154,
+      "p95": 0.4538695812225342
+    },
+    {
+      "sample_id": "GenText_Forensic_00012957",
+      "is_forged": false,
+      "language_code": "ms",
+      "max": 0.9740425944328308,
+      "top3": 0.9740425944328308,
+      "top5": 0.9740425944328308,
+      "p95": 0.9688010215759277
+    },
+    {
+      "sample_id": "GenText_Forensic_00002636",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.9817357659339905,
+      "top3": 0.9782171249389648,
+      "top5": 0.9745498895645142,
+      "p95": 0.8636561632156372
+    },
+    {
+      "sample_id": "GenText_Forensic_00002210",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.977022647857666,
+      "top3": 0.9749032855033875,
+      "top5": 0.9737339019775391,
+      "p95": 0.9542487263679504
+    },
+    {
+      "sample_id": "GenText_Forensic_00002319",
+      "is_forged": false,
+      "language_code": "en",
+      "max": 0.974821150302887,
+      "top3": 0.9670913815498352,
+      "top5": 0.9499917030334473,
+      "p95": 0.7352243661880493
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "train_docs": 501,
+  "val_docs": 87,
+  "frozen_test_docs": 46,
+  "winner_global_arch": "efficientnet_b0",
+  "elapsed_s": 529.7,
+  "results": [
+    {
+      "method": "ELA Q90 (99.5p Z)",
+      "val_roc_auc": 0.5687,
+      "test_roc_auc": 0.5482,
+      "test_pr_auc": 0.5339,
+      "test_f1_at_val_th": 0.5714,
+      "test_precision": 0.5385,
+      "test_recall": 0.6087,
+      "test_fpr": 0.5217
+    },
+    {
+      "method": "SRM 5x5 (99.5p Z)",
+      "val_roc_auc": 0.4186,
+      "test_roc_auc": 0.4272,
+      "test_pr_auc": 0.4555,
+      "test_f1_at_val_th": 0.5769,
+      "test_precision": 0.5172,
+      "test_recall": 0.6522,
+      "test_fpr": 0.6087
+    },
+    {
+      "method": "JPEG Ghost (p99)",
+      "val_roc_auc": 0.5285,
+      "test_roc_auc": 0.3516,
+      "test_pr_auc": 0.4262,
+      "test_f1_at_val_th": 0.6154,
+      "test_precision": 0.4762,
+      "test_recall": 0.8696,
+      "test_fpr": 0.9565
+    },
+    {
+      "method": "DCT 8x8 Block Ratio",
+      "val_roc_auc": 0.4656,
+      "test_roc_auc": 0.3894,
+      "test_pr_auc": 0.5092,
+      "test_f1_at_val_th": 0.5424,
+      "test_precision": 0.4444,
+      "test_recall": 0.6957,
+      "test_fpr": 0.8696
+    },
+    {
+      "method": "ForensicCNN v3 (patch, 94 real docs)",
+      "val_roc_auc": 0.8219,
+      "test_roc_auc": 0.7845,
+      "test_pr_auc": 0.7865,
+      "test_f1_at_val_th": 0.7636,
+      "test_precision": 0.6562,
+      "test_recall": 0.913,
+      "test_fpr": 0.4783,
+      "test_brier": 0.3129
+    },
+    {
+      "method": "ForensicDualNet v4.1 (top3)",
+      "val_roc_auc": 0.8702,
+      "test_roc_auc": 0.8998,
+      "test_pr_auc": 0.9157,
+      "test_f1_at_val_th": 0.7541,
+      "test_precision": 0.6053,
+      "test_recall": 1.0,
+      "test_fpr": 0.6522,
+      "test_brier": 0.4231
+    },
+    {
+      "method": "ForensicDualNet v4.1 (top5)",
+      "val_roc_auc": 0.8515,
+      "test_roc_auc": 0.8998,
+      "test_pr_auc": 0.914,
+      "test_f1_at_val_th": 0.8,
+      "test_precision": 0.7407,
+      "test_recall": 0.8696,
+      "test_fpr": 0.3043,
+      "test_brier": 0.3965
+    },
+    {
+      "method": "ForensicDualNet v4.1 (p95)",
+      "val_roc_auc": 0.8504,
+      "test_roc_auc": 0.896,
+      "test_pr_auc": 0.8956,
+      "test_f1_at_val_th": 0.7931,
+      "test_precision": 0.6571,
+      "test_recall": 1.0,
+      "test_fpr": 0.5217,
+      "test_brier": 0.2317
+    },
+    {
+      "method": "GlobalNet EfficientNet-B0 (5ch 384px)",
+      "val_roc_auc": 0.6715,
+      "test_roc_auc": 0.7524,
+      "test_pr_auc": 0.7723,
+      "test_f1_at_val_th": 0.6977,
+      "test_precision": 0.75,
+      "test_recall": 0.6522,
+      "test_fpr": 0.2174,
+      "test_brier": 0.2115
+    },
+    {
+      "method": "GlobalNet ConvNeXt-Tiny (5ch 384px)",
+      "val_roc_auc": 0.5632,
+      "test_roc_auc": 0.5728,
+      "test_pr_auc": 0.5583,
+      "test_f1_at_val_th": 0.7097,
+      "test_precision": 0.5641,
+      "test_recall": 0.9565,
+      "test_fpr": 0.7391,
+      "test_brier": 0.2528
+    },
+    {
+      "method": "Logit Blend (DualNet v4.1 + EffNet + ConvNeXt)",
+      "val_roc_auc": 0.7738,
+      "test_roc_auc": 0.8658,
+      "test_pr_auc": 0.8632,
+      "test_f1_at_val_th": 0.8511,
+      "test_precision": 0.8333,
+      "test_recall": 0.8696,
+      "test_fpr": 0.1739,
+      "test_brier": 0.2166
+    },
+    {
+      "method": "Stacked Neural Ensemble (val-fit LogReg)",
+      "val_roc_auc": 0.8684,
+      "test_roc_auc": 0.8885,
+      "test_pr_auc": 0.8927,
+      "test_f1_at_val_th": 0.8148,
+      "test_precision": 0.7097,
+      "test_recall": 0.9565,
+      "test_fpr": 0.3913,
+      "test_brier": 0.1377
+    },
+    {
+      "method": "Full Physics+Neural Meta-Ensemble (val-fit LogReg)",
+      "val_roc_auc": 0.9477,
+      "test_roc_auc": 0.8847,
+      "test_pr_auc": 0.8934,
+      "test_f1_at_val_th": 0.8,
+      "test_precision": 0.7407,
+      "test_recall": 0.8696,
+      "test_fpr": 0.3043,
+      "test_brier": 0.1361
+    }
+  ]
+}

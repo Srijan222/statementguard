@@ -1,0 +1,534 @@
+{
+  "val": [
+    {
+      "is_forged": 1,
+      "bag_logit": -1.65625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -0.158203125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 4.65625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -3.609375
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 5.65625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 8.625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -0.87109375
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 1.046875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 7.34375
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -0.443359375
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 3.578125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -0.0164794921875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -8.3125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -1.4453125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 2.890625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -2.921875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 3.625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -1.28125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -2.21875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 1.6953125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -7.8125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 2.015625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -0.97265625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -2.265625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -1.3203125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 2.28125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 2.765625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -0.87890625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -5.5
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 7.15625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -0.07666015625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 1.3828125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 0.384765625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -0.96875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 1.296875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -3.765625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -4.71875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -1.3828125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 2.265625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -0.8046875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 3.5625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 7.71875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 2.3125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -2.125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -4.9375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": 3.28125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -8.1875
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -6.0
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": 0.609375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -5.625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -12.375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -1.359375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -7.5625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -9.0
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -4.96875
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -6.84375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -1.6328125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -5.625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -7.625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -7.1875
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -4.375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -7.03125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -8.6875
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -7.96875
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -7.3125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -7.5
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -7.15625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -6.46875
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -2.953125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -8.5
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -5.84375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -10.0625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -10.1875
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -8.4375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -6.0625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -8.5625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -7.4375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -5.84375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -6.4375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -9.125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -5.0625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -4.375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -6.375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -4.09375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -6.625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -8.8125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -9.5
+    }
+  ],
+  "test": [
+    {
+      "is_forged": 1,
+      "bag_logit": 0.0849609375
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 11.875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 7.5625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 1.1640625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -2.5625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -0.97265625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -3.734375
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -3.109375
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 1.6640625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 3.1875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -5.75
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -5.6875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -1.40625
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -1.3828125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -4.78125
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 3.296875
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -0.2177734375
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 1.0
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -0.054443359375
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -4.09375
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": 0.77734375
+    },
+    {
+      "is_forged": 1,
+      "bag_logit": -2.921875
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -1.1640625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -6.84375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -6.25
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -4.28125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -0.01953125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": 0.0673828125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -4.125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -2.515625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -7.375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -5.53125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -9.125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -9.0625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -8.625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -4.90625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -6.625
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -5.4375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -4.59375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -9.4375
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -7.03125
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -4.75
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -11.0
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -2.5
+    },
+    {
+      "is_forged": 0,
+      "bag_logit": -5.75
+    }
+  ]
+}

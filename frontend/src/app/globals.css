@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+:root {
+  /* Obsidian Instrument Palette — restrained dark-neutral graphite layers */
+  --bg-stage: #07090d;
+  --bg-canvas: #0b0e14;
+  --bg-surface: #11151d;
+  --bg-elevated: #171d27;
+  --bg-hover: #1d2432;
+
+  /* Crisp hairline dividers (zero heavy glow borders) */
+  --border-subtle: rgba(226, 232, 240, 0.08);
+  --border-strong: rgba(226, 232, 240, 0.14);
+  --border-focus: #38bdf8;
+
+  /* High-contrast accessible typography (≥ 4.5:1 for secondary prose) */
+  --text-primary: #f1f5f9;
+  --text-secondary: #a3b0c4;
+  --text-muted: #7c8aa1;
+
+  /* Semantic Forensic Accents (used strictly for state & evidence) */
+  --accent-sky: #38bdf8;
+  --accent-emerald: #10b981;
+  --accent-amber: #f59e0b;
+  --accent-crimson: #f43f5e;
+  --accent-violet: #a78bfa;
+
+  /* Custom motion curves (emil-design-eng) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Semantic z-index scale */
+  --z-sticky: 10;
+  --z-dock: 20;
+  --z-header: 30;
+  --z-popover: 40;
+  --z-toast: 50;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-ibm-plex-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono-num {
+  font-family: var(--font-ibm-plex-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Precision optical drafting stage behind the rendered statement */
+.optical-grid {
+  background-color: var(--bg-stage);
+  background-image:
+    radial-gradient(ellipse 65% 40% at 50% 0%, rgba(56, 189, 248, 0.045), transparent 70%),
+    radial-gradient(rgba(148, 163, 184, 0.11) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px;
+}
+
+.whatsapp-bg {
+  background-color: #0a1318;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Tactile button press feedback */
+.press-btn {
+  transition: transform 140ms var(--ease-out), background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+.press-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.press-btn:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+
+/* Gentle panel reveal — always starts near-settled, never from scale(0) */
+@keyframes panelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.panel-enter {
+  animation: panelEnter 220ms var(--ease-out) both;
+}
+
+/* Skeleton shimmer for active pipeline analysis */
+@keyframes sgShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.03) 25%,
+    rgba(255, 255, 255, 0.075) 50%,
+    rgba(255, 255, 255, 0.03) 75%
+  );
+  background-size: 200% 100%;
+  animation: sgShimmer 1.4s linear infinite;
+}
+
+/* Subtle horizontal scanner sweep for live analysis */
+@keyframes scanSweep {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.7;
+  }
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+.scan-beam {
+  animation: scanSweep 2.1s var(--ease-in-out) infinite;
+}
+
+/* Subtle refined scrollbars matching obsidian surface */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.36);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel-enter,
+  .skeleton-shimmer,
+  .scan-beam {
+    animation: none !important;
+  }
+  .press-btn {
+    transition: none !important;
+  }
+}

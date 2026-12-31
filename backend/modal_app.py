@@ -95,7 +95,7 @@ image = (
     timeout=300,
     min_containers=0,
     max_containers=1,  # Keeps Preset D in-memory stip state consistent on one warm container
-    scaledown_window=300,  # Stays warm 5 min after activity, then scales to $0/hr
+    scaledown_window=120,  # Stays warm 2 min after last active request, then scales to $0/hr
 )
 @modal.asgi_app()
 def fastapi_app():

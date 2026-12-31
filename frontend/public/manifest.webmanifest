@@ -1,0 +1,21 @@
+{
+  "name": "StatementGuard — 4-Layer Financial Document Firewall",
+  "short_name": "StatementGuard",
+  "description": "Open-source forensic bank statement firewall with PDF structure analysis, ELA/CNN visual splice detection, exact Decimal math, domain rules, and LangGraph stip automation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b12",
+  "theme_color": "#070b12",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

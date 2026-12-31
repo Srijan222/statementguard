@@ -4,6 +4,7 @@ import React, { useRef, useState } from "react";
 import {
   AlertOctagon,
   Cpu,
+  Github,
   Loader2,
   ShieldCheck,
   Upload,
@@ -94,18 +95,24 @@ export default function TopBar({
           </div>
           <div className="mt-1 flex items-center gap-1.5 text-[10.5px]">
             {health?.cuda_available ? (
-              <span className="inline-flex items-center gap-1 text-emerald-400/95">
+              <span className="inline-flex items-center gap-1 text-emerald-400/95" title="Connected to live CUDA GPU backend">
                 <Zap className="h-2.5 w-2.5" />
                 <span className="font-mono-num">
                   {health.gpu_name?.replace("NVIDIA GeForce ", "") || "CUDA GPU"}
                 </span>
               </span>
-            ) : (
-              <span className="inline-flex items-center gap-1 text-[var(--text-secondary)]">
+            ) : health ? (
+              <span className="inline-flex items-center gap-1 text-[var(--text-secondary)]" title="Running locally on CPU">
                 <Cpu className="h-2.5 w-2.5" />
-                <span className="font-mono-num">
-                  {health ? "CPU Local" : "Connecting"}
-                </span>
+                <span className="font-mono-num">CPU Local</span>
+              </span>
+            ) : (
+              <span
+                className="inline-flex items-center gap-1 text-sky-300/90"
+                title="GPU scales to zero when idle — wakes automatically when you run a preset or upload a statement"
+              >
+                <Zap className="h-2.5 w-2.5" />
+                <span className="font-mono-num">On-Demand GPU</span>
               </span>
             )}
           </div>
@@ -182,6 +189,17 @@ export default function TopBar({
             <AlertOctagon className="h-3 w-3" /> Error
           </span>
         )}
+
+        <a
+          href="https://github.com/Srijan222/statementguard"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="View source & benchmarks on GitHub"
+          className="press-btn hidden items-center gap-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2.5 py-1.5 text-[11.5px] font-medium text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-slate-100 sm:inline-flex"
+        >
+          <Github className="h-3.5 w-3.5" />
+          <span className="hidden md:inline">GitHub</span>
+        </a>
 
         <input
           ref={inputRef}

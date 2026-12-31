@@ -49,12 +49,7 @@ export default function WorkbenchPage() {
   const [mobilePane, setMobilePane] = useState<MobilePane>("document");
 
   const abortRef = useRef<AbortController | null>(null);
-
-  useEffect(() => {
-    fetchHealth()
-      .then(setHealth)
-      .catch(() => setHealth(null));
-  }, []);
+  const healthFetchedRef = useRef(false);
 
   const allAnomalies = useMemo(
     () => (analysis ? analysis.layers.flatMap((l) => l.anomalies) : []),
@@ -74,6 +69,16 @@ export default function WorkbenchPage() {
       setSseMessage("Uploading document and starting pipeline");
       setActivePreset(opts.preset ?? null);
       setRightTab("forensics");
+
+      // Wake/query backend health lazily only when the user actually runs an analysis
+      if (!healthFetchedRef.current) {
+        healthFetchedRef.current = true;
+        fetchHealth()
+          .then(setHealth)
+          .catch(() => {
+            healthFetchedRef.current = false;
+          });
+      }
 
       try {
         const res = await streamAnalyze({
